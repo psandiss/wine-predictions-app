@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/55499/Codigos/wine_project/mlruns/1/models/m-162b9f8d99ee4ddbbd09140d05cfbf04/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-162b9f8d99ee4ddbbd09140d05cfbf04
+model_size_bytes: 1869932
+model_uuid: m-162b9f8d99ee4ddbbd09140d05cfbf04
+prompts: null
+run_id: 3fc8d464f0834d4ea7b2b5b961532b2f
+utc_time_created: '2026-07-26 23:27:24.045535'
